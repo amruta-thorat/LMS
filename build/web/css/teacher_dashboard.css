@@ -1,0 +1,36 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 7 Jan 2026, 5:45:31 pm
+    Author     : Amruta05
+*/
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.search-container {
+  height: 40px;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 8px 16px;
+  height: 40px;
+  border: 1px solid black;;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+.sample-donut{
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    border: 10px solid black;
+}
